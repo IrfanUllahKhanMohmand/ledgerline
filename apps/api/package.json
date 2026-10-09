@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc --noEmit",
-    "start": "tsx src/index.ts",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc --noEmit",
+    "start": "node init && tsx src/index.ts",
     "test": "tsx --test src/app.test.ts"
   },
   "dependencies": {

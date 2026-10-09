@@ -1,6 +1,4 @@
 .DS_Store
-.env
-.env.local
 *.log
 
 node_modules/
@@ -10,3 +8,4 @@ dist/
 **/.dart_tool/
 **/.flutter-plugins
 **/.flutter-plugins-dependencies
+config.bat
